@@ -1,0 +1,1 @@
+This will contain an unsorted bunch of insights that we gathered about the KinectStudio API. (Tala, 24.04.15)
