@@ -38,4 +38,5 @@ besides sample tests, some test-generation would be interesting to get started a
 ## Single Frame Tests
 ## Frame Sequence Tests
 ## autonomous methods Tests
-
+* Uses Playback from Studio
+* enables playback from full files and sequences
