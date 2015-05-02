@@ -14,3 +14,4 @@ This will contain an unsorted bunch of insights that we gathered about the Kinec
 * Bodyframes are generated based on Depthframes and are not directly stored in .xef-Files. Therefore, all Body-related Data is likely to change over different Playbacks. 
 * During the first Playback, Framedrops seems to happen, that problem vanish during additional Playbacks. 
 * No initialisations of Kinect-Frames are possible due to privat constructors. This leads to the problem of Testing without using self-build Classes. 
+* Testing event-handling is currently difficult because the handling code will not be executed within the same application (???)
